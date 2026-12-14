@@ -1,5 +1,7 @@
 # Hi, I'm Lila 👋
 
+**[Portfolio → lilapeck.github.io](https://lilapeck.github.io)** · [LinkedIn](https://www.linkedin.com/in/lila-peck)
+
 Sophomore at **Vanderbilt University** (Nashville, TN) studying Human & Organizational Development, with minors in Generative AI, Data Science and Business. I'm looking for roles in **AI, data analytics, product management and business strategy**.
 
 I build small, working things and test them honestly, including writing down where they fall short.
@@ -17,5 +19,6 @@ Type a mood, get a Spotify playlist built from your own library, ranked by Last.
 
 ## Contact
 
+- [Portfolio](https://lilapeck.github.io)
 - [LinkedIn](https://www.linkedin.com/in/lila-peck)
 - lila.j.peck@vanderbilt.edu
